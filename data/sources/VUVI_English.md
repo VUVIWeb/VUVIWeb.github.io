@@ -200,6 +200,7 @@ It's hard to renew immediately, so if you don't want to miss something, you can 
   * [围棋教程](https://tieba.baidu.com/p/3413670740?red_tag=0900211857)
 
 * ### Entertainments
+  * [StagePeek](https://stagepeek.live/): Interactive 2D seating charts and 3D concert stage-view simulator with 1x–10x smartphone camera zoom across 201 global arenas and stadiums.
   * [PokéBonk](https://pokebonk.com/): A free, unofficial Pokémon 3D survival game playable in the browser, with evolutions and waves of enemies.
   * [小霸王在线游戏](https://www.yikm.net/)
   * [网易云游戏平台](https://cg.163.com/#/mobile)
