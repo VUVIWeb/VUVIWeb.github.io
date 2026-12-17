@@ -171,6 +171,7 @@ It's hard to renew immediately, so if you don't want to miss something, you can 
   * [AI对对联](https://ai.binwang.me/couplet/)
   * [北大财务部](https://cwfw.pku.edu.cn/): 可以查工资奖学金信息
   * [Browser.lol](https://browser.lol/): Use this virtual browser within your existing one to test website reachability from outside of your network.
+  * [SpokesX Video Audio Loudness Calculator](https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator): Free no-login, zero-upload browser calculator for ITU-R BS.1770-4 and EBU R128 LUFS loudness normalization, WCAG 1.4.7 20 dB voiceover ducking, True-Peak headroom, and FFmpeg loudnorm commands.
 
 * ### Courses
   * [贵校课程资料民间整理](https://github.com/lib-pku/libpku)
