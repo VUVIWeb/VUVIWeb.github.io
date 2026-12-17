@@ -509,6 +509,7 @@
   * [Windy](https://www.windy.com/39.910/116.390?temp,34.470,109.556,5): 强大的天气预报网站
   * [中国制霸](https://lab.magiconch.com/china-ex/): 省级行政区打卡填色地图
   * [Browser.lol](https://browser.lol/): Use this virtual browser within your existing one to test website reachability from outside of your network.
+  * [SpokesX 音视频响度 LUFS 计算器](https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator): 纯前端免登录零上传音视频响度（ITU-R BS.1770-4 / EBU R128 LUFS）、WCAG 1.4.7 20 dB 人声闪避与 FFmpeg loudnorm 参数计算工具
   * [Jiffy Reader](https://github.com/ansh/jiffyreader.com): 这个插件可以把网页转换成bionic reading
   * [Bionic for Zotero Reader](https://github.com/windingwind/bionic-for-zotero): 使zotero支持bionic reading
   * [Wayback Machine](https://web.archive.org/): 可以查询网页的历史变更记录，查到过去某个时间点的网页是什么样子
