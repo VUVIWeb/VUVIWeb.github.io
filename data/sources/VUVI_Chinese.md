@@ -415,6 +415,7 @@
   * [gamer520](https://www.gamer520.com/): 游戏白嫖网站
   * [图寻](https://tuxun.fun/): 根据图片猜测所在城市
   * [国际象棋](https://www.chess.com/)
+  * [PlayFind](https://findasmallgametoplay.com/)：免费即玩的小游戏精选站，无需下载和注册，按摸鱼、治愈、解谜、仅鼠标、触屏等分类浏览，支持中英日韩多语言
    
 * ## 影音
   * [Every Noise at Once](https://everynoise.com/): 在音乐流派地图中搜索与探索不同风格，了解它们之间的相似关系。

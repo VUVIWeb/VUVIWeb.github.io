@@ -205,6 +205,7 @@ It's hard to renew immediately, so if you don't want to miss something, you can 
   * [网易云游戏平台](https://cg.163.com/#/mobile)
   * [岳云鹏孙越爆笑相声合辑](https://www.ximalaya.com/xiangsheng/11219907/)
   * [daniwell official website](https://aidn.jp/): 一个莫名其妙的沙雕网站
+  * [PlayFind](https://findasmallgametoplay.com/): A curated collection of free small browser games you can play right away, with no download or sign-up, grouped by mood such as cozy, puzzle, mouse-only, and touch-friendly.
 
 
 
